@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+cards/
+previews/
+btc.jpg
+config.json

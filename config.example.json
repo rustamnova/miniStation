@@ -1,0 +1,16 @@
+{
+  "device_url": "http://192.168.1.123",
+  "currency": "usd",
+  "album_seconds": 5,
+  "refresh_seconds": 300,
+  "coins": [
+    "bitcoin",
+    "ethereum",
+    "ripple",
+    "binancecoin",
+    "solana",
+    "dogecoin"
+  ],
+  "output_dir": "cards",
+  "mode": "album"
+}
