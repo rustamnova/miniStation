@@ -1,5 +1,7 @@
 # miniStation
 
+Shop  https://aliexpress.ru/item/1005010582914543.html?spm=a2g2w.orderdetail.0.0.72144aa6DFPcFr&sku_id=12000056409577869
+
 `miniStation` turns a GeekMagic SmallTV Ultra into a rotating crypto display.
 It renders 240x240 cards for selected coins, uploads them to the device album,
 and lets the device rotate them automatically.
