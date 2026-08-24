@@ -1,0 +1,196 @@
+{
+  "communities": {
+    "0": [
+      "btc_screen_draw_center",
+      "btc_screen_font",
+      "btc_screen_hex_to_rgb",
+      "btc_screen_money",
+      "btc_screen_render_card",
+      "btc_screen_render_coin_card",
+      "btc_screen_scaled_points",
+      "freetypefont",
+      "imagedraw",
+      "imagefont"
+    ],
+    "1": [
+      "btc_screen",
+      "btc_screen_clear_remote_images",
+      "btc_screen_fetch_market_data",
+      "btc_screen_get_url",
+      "btc_screen_marketdata",
+      "btc_screen_run_album",
+      "btc_screen_set_album_autoplay",
+      "btc_screen_set_remote_image",
+      "btc_screen_upload_file"
+    ],
+    "2": [
+      "btc_screen_apply_config",
+      "btc_screen_load_config",
+      "btc_screen_main",
+      "btc_screen_render_album",
+      "btc_screen_run_once",
+      "btc_screen_run_rotation",
+      "btc_screen_selected_coin_ids",
+      "namespace",
+      "path"
+    ],
+    "3": [
+      "btc_screen_coindata",
+      "btc_screen_compact_money",
+      "btc_screen_fetch_selected_coins",
+      "btc_screen_fetch_top_coins",
+      "btc_screen_http_json",
+      "btc_screen_render_top10_card",
+      "datetime"
+    ],
+    "4": [
+      "run_once",
+      "run_once_invoke_python"
+    ],
+    "5": [
+      "install_task"
+    ],
+    "6": [
+      "run_loop"
+    ],
+    "7": [
+      "uninstall_task"
+    ]
+  },
+  "cohesion": {
+    "0": 0.28888888888888886,
+    "1": 0.4166666666666667,
+    "2": 0.4722222222222222,
+    "3": 0.42857142857142855,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0
+  },
+  "gods": [
+    {
+      "id": "btc_screen_run_once",
+      "label": "run_once()",
+      "degree": 14
+    },
+    {
+      "id": "btc_screen_render_coin_card",
+      "label": "render_coin_card()",
+      "degree": 13
+    },
+    {
+      "id": "btc_screen_render_card",
+      "label": "render_card()",
+      "degree": 9
+    },
+    {
+      "id": "btc_screen_run_rotation",
+      "label": "run_rotation()",
+      "degree": 9
+    },
+    {
+      "id": "btc_screen_run_album",
+      "label": "run_album()",
+      "degree": 8
+    },
+    {
+      "id": "btc_screen_render_top10_card",
+      "label": "render_top10_card()",
+      "degree": 8
+    },
+    {
+      "id": "btc_screen_font",
+      "label": "font()",
+      "degree": 7
+    },
+    {
+      "id": "btc_screen_render_album",
+      "label": "render_album()",
+      "degree": 7
+    },
+    {
+      "id": "btc_screen_fetch_selected_coins",
+      "label": "fetch_selected_coins()",
+      "degree": 7
+    },
+    {
+      "id": "btc_screen_coindata",
+      "label": "CoinData",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "render_card()",
+      "target": "MarketData",
+      "source_files": [
+        "btc_screen.py",
+        "btc_screen.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 1 → community 0"
+    },
+    {
+      "source": "render_coin_card()",
+      "target": "CoinData",
+      "source_files": [
+        "btc_screen.py",
+        "btc_screen.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 3 → community 0"
+    },
+    {
+      "source": "font()",
+      "target": "Path",
+      "source_files": [
+        "btc_screen.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 0 → community 2"
+    },
+    {
+      "source": "fetch_market_data()",
+      "target": "http_json()",
+      "source_files": [
+        "btc_screen.py",
+        "btc_screen.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 1 → community 3"
+    },
+    {
+      "source": "run_once()",
+      "target": "fetch_market_data()",
+      "source_files": [
+        "btc_screen.py",
+        "btc_screen.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 1 → community 2"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `font()` connect `Community 0` to `Community 1`, `Community 2`, `Community 3`?",
+      "why": "High betweenness centrality (0.089) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `render_coin_card()` connect `Community 0` to `Community 1`, `Community 2`, `Community 3`?",
+      "why": "High betweenness centrality (0.052) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `run_once()` connect `Community 2` to `Community 0`, `Community 1`, `Community 3`?",
+      "why": "High betweenness centrality (0.047) - this node is a cross-community bridge."
+    }
+  ]
+}

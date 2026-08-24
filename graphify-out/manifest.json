@@ -1,0 +1,38 @@
+{
+  "btc_screen.py": {
+    "mtime": 1778682661.453,
+    "seen": 1787568237.7378745,
+    "ast_hash": "c70332636f30426c4d9fa115165f4b2f",
+    "semantic_hash": "c70332636f30426c4d9fa115165f4b2f"
+  },
+  "config.example.json": {
+    "mtime": 1778682661.517,
+    "seen": 1787568237.7378786,
+    "ast_hash": "26cd004e7d3daf3a2a5713bbe54acab5",
+    "semantic_hash": "26cd004e7d3daf3a2a5713bbe54acab5"
+  },
+  "install_task.ps1": {
+    "mtime": 1778682706.072,
+    "seen": 1787568237.7378802,
+    "ast_hash": "ccde4d447f7c17acef4e6207e6782e84",
+    "semantic_hash": "ccde4d447f7c17acef4e6207e6782e84"
+  },
+  "run_loop.ps1": {
+    "mtime": 1778682706.058,
+    "seen": 1787568237.7378814,
+    "ast_hash": "253bb2f284aaebb92ea2e80a9591fe7a",
+    "semantic_hash": "253bb2f284aaebb92ea2e80a9591fe7a"
+  },
+  "run_once.ps1": {
+    "mtime": 1778682801.722,
+    "seen": 1787568237.7378824,
+    "ast_hash": "3de6b055a0de9081b35228aff358c4c3",
+    "semantic_hash": "3de6b055a0de9081b35228aff358c4c3"
+  },
+  "uninstall_task.ps1": {
+    "mtime": 1776778019.266,
+    "seen": 1787568237.737883,
+    "ast_hash": "6d068536e7674a79a8aa8d57940599ba",
+    "semantic_hash": "6d068536e7674a79a8aa8d57940599ba"
+  }
+}
